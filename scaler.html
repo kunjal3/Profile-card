@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+  /* General styles */
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: black;
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+/* Card styles */
+    .card {
+        background: white;
+        padding: 2rem;
+        border-radius: 15px;
+        text-align: center;
+        max-width: 300px;
+        width: 90%;
+    }
+
+/* Profile image */
+    .profile-img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 1rem;
+    }
+
+/* Name */
+    .card h2 {
+        margin: 0.5rem 0;
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+
+/* Bio text */
+    .card p {
+        font-size: 1rem;
+        color: #555;
+        margin-bottom: 1.5rem;
+    }
+
+/* Button */
+    .card button {
+        padding: 10px 20px;
+        background: #111827; /* dark navy/black */
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: background 0.3s ease;
+    }
+
+    .card button:hover {
+        background: #2563eb; /* blue on hover */
+    }
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="/tree img.jpg" alt="Profile" class="profile-img">
+    <h2>Alex Johnson</h2>
+    <p>Frontend developer. Coffee, CSS, and clean UI.</p>
+    <button>Follow</button>
+  </div>
+</body>
+</html>
